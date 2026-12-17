@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optd-inference"
+version = "0.1.1"
+description = "OPTD inference for TAD-LLaDA-Speed"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch>=2.5,<3",
+    "transformers==4.51.3",
+    "huggingface-hub>=0.34,<1",
+    "safetensors>=0.5,<1",
+    "jinja2>=3.1",
+]
+
+[project.scripts]
+optd = "optd:main"
+
+[tool.setuptools]
+py-modules = ["optd"]

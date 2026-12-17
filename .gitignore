@@ -1,0 +1,7 @@
+# Keep weights, prompts and local environments out of the inference repository.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/optd.py
+!/pyproject.toml
