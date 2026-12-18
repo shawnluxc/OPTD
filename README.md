@@ -6,11 +6,10 @@ Run the OPTD LoRA adapter with greedy decoding and up to three active 32-token b
 
 ## Quickstart
 
-The [OPTD LoRA checkpoint](https://huggingface.co/shawnluxc/OPTD-TAD-LLaDA-8B-LoRA) is private. Use a Hugging Face account with read access. Run these commands from the repository root in a fresh Python environment. Skip `hf auth login` if already signed in.
+Run these commands from the repository root in a fresh Python environment to install OPTD, download the [LoRA checkpoint](https://huggingface.co/shawnluxc/OPTD-TAD-LLaDA-8B-LoRA), verify it, and generate an answer.
 
 ```bash
 python -m pip install .
-hf auth login
 hf download shawnluxc/OPTD-TAD-LLaDA-8B-LoRA adapter_config.json adapter_model.safetensors SHA256SUMS LICENSE \
   --revision eb1c8427ae23d96f825c617bfed6afd189a8592f --local-dir ../OPTD-LoRA
 python -m optd --verify
